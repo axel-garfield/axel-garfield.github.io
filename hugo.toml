@@ -1,0 +1,4 @@
+baseURL = 'https://axel-garfield.github.io/'
+locale = 'en-us'
+title = "Poesie Axel"
+theme = "paige"
